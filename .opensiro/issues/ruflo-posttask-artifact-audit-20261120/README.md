@@ -17,4 +17,7 @@ Distinct evaluation object: *post-action task output truth* rather than original
 
 - Protocol v0.18.3; source d76790119134fe82d847e0ebced8fa16389cdbd7.
 - Reuse original [#640](https://github.com/ruvnet/ruflo/issues/640); [exact comment draft](maintainer-comment-draft.md), NOT PUBLISHED. Public fork Issues disabled.
-- Historical provenance above retained; current decision and review pins in [roadmap.md](roadmap.md).
+- Pre-POST reconciliation: #2033 author correction and #3098 maintainer update reviewed; both are adjacent but not equivalent to ordinary task completion verification. Exact #640 remains OPEN/unlocked with 12 unchanged comments.
+- History: HISTORY_UNVERIFIED for global novelty because fork-native Issues/Discussions/PRs are not covered; no novelty claim. Exact original #640 and its complete comment thread were manually reconciled.
+- Exact comment body unchanged; SHA-256 3c6fb166f28f5acc1b691988170505526c6eb5cb36678c59d942488de39eda89.
+- Updated history fingerprint in [roadmap.md](roadmap.md); previous approval was commit-specific and requires renewed approval for the new metadata commit.

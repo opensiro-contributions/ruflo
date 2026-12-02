@@ -110,6 +110,15 @@ Bounded 321 broad and 63 comment-subject results used for lead triage, targeted 
 - Publication review action: original_issue_comment
 - Publication review destination: https://github.com/ruvnet/ruflo/issues/640
 - Publication review title SHA256: 1964b8ce35f7fff98e8e48e3abc0640d5b26bcf1dd675659fa91caeac2f21c4d
-- Publication review history SHA256: 0658a6d7f8c74cf0fcfec065d1ccc8bba4453c9e93b4d9150946f9c4711e46f0
+- Publication review history SHA256: 7ba618ba8c8eeaf86b7701ba84c97528dcc08244817d254db545184d6736fd9a
 - Publication review resolution: REUSE_EXISTING
 - Publication review rationale: [#640](https://github.com/ruvnet/ruflo/issues/640) owns the broader outcome; add a concrete [ordinary completion seam](https://github.com/ruvnet/ruflo/blob/d76790119134fe82d847e0ebced8fa16389cdbd7/v3/%40claude-flow/swarm/src/unified-coordinator.ts#L930-L960) question reusing open [#3296](https://github.com/ruvnet/ruflo/pull/3296)/[#3298](https://github.com/ruvnet/ruflo/pull/3298) verifier/epoch pattern rather than duplicate Issue. Owner decides promotion, original maintainer adoption.
+
+
+## Pre-POST history reconciliation — 2026-12-02
+
+The approval-time and immediate pre-POST bounded searches returned the same 63 original-repository Issue/PR/Discussion identities and no search errors, but two existing search-result update timestamps changed. Source-first review of the new comments: [#2033 author correction](https://github.com/ruvnet/ruflo/issues/2033#issuecomment-7334233396) retracts earlier overclaimed PII plugin evaluation results and reports corrected synthetic-corpus results; this is a third-party PII plugin proposal, not ordinary task-completion verification. [#3098 maintainer update](https://github.com/ruvnet/ruflo/issues/3098#issuecomment-7336824661) adds binding constraint-preservation fields and explicitly distinguishes content preservation from downstream enforcement; this is adjacent communication/constraint integrity work, not an ordinary coordinator completion/acceptance gate. The approved comment remains accurately scoped and unchanged.
+
+The exact target [#640](https://github.com/ruvnet/ruflo/issues/640) remains OPEN / unlocked, updated_at 2026-09-08T05:20:35Z, with 12 comments; all 12 were re-read and are byte-for-byte unchanged from the prior review, with no xLagerFeuer comment. Exact outbound body SHA-256 remains 3c6fb166f28f5acc1b691988170505526c6eb5cb36678c59d942488de39eda89.
+
+**History limitation:** `publication_history.py` continues to label the candidate `HISTORY_UNVERIFIED` because its novelty classifier does not search fork Issues, Discussions or PRs for an `original_issue_comment` action. Bounded archive projection is CHECKED_BOUNDED, `scan_complete=true`, zero errors, but `historical_inventory_complete=false`; do not claim global novelty. This route reuses the already existing original Issue #640 rather than creating a novel Issue. Source-first manual reconciliation of the exact destination, its complete comment thread and the changed relevant native search hits is recorded above. The history fingerprint is updated to the current observed value; the persisted roadmap gate must be rerun against the new metadata commit. The previous owner approval named the old metadata commit and does not authorize a changed commit.
