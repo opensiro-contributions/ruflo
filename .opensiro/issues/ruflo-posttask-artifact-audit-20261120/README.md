@@ -13,3 +13,8 @@
 - **Validation:** structural protocol case validator to be run before persistence; not proof of native semantics
 
 Distinct evaluation object: *post-action task output truth* rather than original [#3191](https://github.com/ruvnet/ruflo/issues/3191) *pre-action task feasibility*. The original maintainer owns the product decision.
+## Current publication review
+
+- Protocol v0.18.3; source d76790119134fe82d847e0ebced8fa16389cdbd7.
+- Reuse original [#640](https://github.com/ruvnet/ruflo/issues/640); [exact comment draft](maintainer-comment-draft.md), NOT PUBLISHED. Public fork Issues disabled.
+- Historical provenance above retained; current decision and review pins in [roadmap.md](roadmap.md).
