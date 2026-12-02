@@ -1,32 +1,88 @@
-# Ruflo — optional independent post-task artifact audit (Human draft)
+# Ruflo — ordinary swarm completion audit (OpenSiro Roadmap)
+
+**PLAN_ONLY · proposal-stage GO · research NEEDS_EVIDENCE · DRAFT — NOT PUBLISHED**
+
+**One-sentence proposal:** Reuse native federation verifier/attempt fencing for opt-in independently verified ordinary swarm task acceptance.
+**Canonical decision receipt:** [roadmap.md](roadmap.md).
+**Technical companion:** [constructor-sufficiency.md](constructor-sufficiency.md).
+**Working fork:** opensiro-contributions/ruflo · **Case:** ruflo-posttask-artifact-audit-20261120.
+
+## 1. Why Opensiro and central accepted VSM assessment
+
+OpenSiro studies reusable organizational specifications, not mandatory architecture or proven cost reduction.
+
+> ACCEPTED HISTORICAL INDEX — not current-HEAD grades or proposed after-states
+>
+> S1=A · S2=C · S3=C · S3*=— · S4=— · S5=—
+>
+> [Accepted Index](https://github.com/opensiro/vsm-harness-index/blob/790a0237f4e95e700654a6dd122ea00b7879a599/assessments/ru/ruflo.md), blob 4bb0859754b58e8f994e056f11cec1cdf0d33ddd, review_ref 2602b642d92234c710ffbe96bfb33007d481ceab, reviewed 2026-09-17, Profile 0.2.2 / Skills 0.3.1.
+
+**Repository-wide audit:** Historical November survey plus targeted refresh at [d7679011](https://github.com/ruvnet/ruflo/commit/d76790119134fe82d847e0ebced8fa16389cdbd7): tree, swarm coordinator/tests, package, CLI witness, guidance, managed verifier, federation PRs and contributor rules. Not an exhaustive new assessment.
+
+| Function / role | Historical Index state | Current owner / closure | Priority |
+| --- | --- | --- | --- |
+| **S1 · Operations** | A | Workers execute tasks | NO_TARGET |
+| **S2 · Coordination** | C | Topology, dependencies and domain pools | NO_TARGET |
+| **S3 · Current management** | C | Coordinator settles tasks and releases capacity | NO_TARGET |
+| **S3* · Independent review** | — | Ordinary task_complete directly settles; related independent checks elsewhere | P0 |
+| **S4 · Future adaptation** | — | Internal learning and maintainer research not proof of runtime external sensing | DEFER |
+| **S5 · Identity/policy** | — | Developer/deployer retains policy | NO_TARGET |
+
+These are ownership categories, not quality ranks: A autonomous owner, C function-specific construction, P parent-governed mode, — historical bounded absence.
+**Priority rationale:** #640 names false completion; ordinary coordinator has concrete seam, federation supplies reusable pattern.
+**Deliberate exclusions / methodology challenge:** No deliberate omission inferred; no policy transfer or regrade.
+**Contributor / maintainer interests (OPTIONAL):** [#640](https://github.com/ruvnet/ruflo/issues/640) documents enforced-handoff programme, not consent to this integration.
+
+## 2. Selected construction hypothesis and operator outcome
 
 **Target transition:** S3*=— -> S3*=C
+**Function-specific disturbance:** Hypothetical worker reports completed task despite artifact failing original goal.
+**Proposed C capability (P0):** Developer selects tasks, authorizes independent verifier, binds verdict to attempt/artifact; hold acceptance, rework or escalate and re-audit.
+**Best native operator alternative:** Inline checks or existing verified federation/managed modes when applicable.
+**Expected user benefit:** HYPOTHETICAL prevention of premature completion propagating to dependent work.
+**Architectural sufficiency argument:** Separate evidence and verdict ownership plus native enforcement and re-observation; critical seam is before terminal settlement.
+
+## 3. Existing native work versus missing construction
+
+**Track A — native coverage:** [#640](https://github.com/ruvnet/ruflo/issues/640) already proposes the overall outcome. [#2916](https://github.com/ruvnet/ruflo/issues/2916) CI attestation; [#3296](https://github.com/ruvnet/ruflo/pull/3296)/[#3298](https://github.com/ruvnet/ruflo/pull/3298) OPEN_PR fenced verification in federation; [#4471](https://github.com/ruvnet/ruflo/pull/4471) MERGED managed verification. [Ordinary completion](https://github.com/ruvnet/ruflo/blob/d76790119134fe82d847e0ebced8fa16389cdbd7/v3/%40claude-flow/swarm/src/unified-coordinator.ts#L930-L960) still settles reported result.
+**Track B — independent on-top C construction:** Reuse verifier identity and attempt/artifact fence at ordinary completion, without duplicating transport.
+| Requirement | Existing | Missing |
+| --- | --- | --- |
+| Independent evidence and verdict | Federation verify / managed host checks | Independent ordinary artifact and attempt binding |
+| Corrective return | Coordinator event/retry; federation reject/requeue | Withhold terminal event until PASS; correction and re-audit |
+
+**Distinctness and falsifier:** REUSE_EXISTING #640, not a novel umbrella architecture. Equivalent shipped ordinary path or impossible lawful authority refutes need.
+
+## 4. Priorities and minimum sufficient result
+
+- **P0:** Opt-in independent ordinary-task acceptance and corrective return.
+- **P1:** Independent access/authority, attempt/artifact binding, event and capacity lifecycle compatibility.
+- **P2:** NONE.
+
+**Proposed C-sufficiency verdict:** PROPOSED_C_SUFFICIENT conditional on future integration and authority validation.
+
+## 5. Proposed acceptance and stop gates
+
+**Future positive test:** Independent PASS emits terminal event; FAIL triggers bounded correction and re-audit.
+**Future negative test:** Stale verdict, revoked access, timeout, cancellation, duplicate result cannot bypass gate; default unchanged.
+**Proposed falsifier:** Equivalent shipped ordinary path or no lawful independent judgment and return.
+**Validation state:** NOT_RUN.
+
+## 6. Independent paths
+
+**Original-native contribution:** Additive comment in #640, no new Issue.
+**Profile / Skills:** No change.
+**Domain fork:** NONE.
+
+## 7. Cost hypothesis
+
+Matched inline checks, verified mode and independent verification; NOT_MEASURED.
+
+## 8. Decision / handoff
+
 **Proposal-stage decision:** GO
 **Research disposition:** NEEDS_EVIDENCE
-
-Canonical [roadmap.md](roadmap.md) · technical [constructor-sufficiency.md](constructor-sufficiency.md). **Internal fork-local plan only; public Issue NOT PUBLISHED.**
-
-## Source-backed current state
-
-Historical [accepted included Index](https://github.com/opensiro/vsm-harness-index/blob/c2e43bf4750841277b3e58d8ba80314121734764/assessments/ru/ruflo.md), dated 2026-09-17, Profile 0.2.2 / Skills 0.3.1, blob `4bb0859754b58e8f994e056f11cec1cdf0d33ddd`; latest studied original [3c2ae911](https://github.com/ruvnet/ruflo/commit/3c2ae9117091675878a1b52998c382570902ae39). This is not a current Index regrade.
-
-| Function / role | Historical Index state | Current source and decisive owner | Candidate / priority |
-| --- | --- | --- | --- |
-| **S1 · Operations** | A | Claude/Codex workers and the task/tool execution loop | NO_TARGET |
-| **S2 · Coordination** | C | Domain queues, dependencies, topology and consensus under configured owners | NO_TARGET |
-| **S3 · Inside-and-now** | C | UnifiedSwarmCoordinator assigns, retries and handles current task status and health | NO_TARGET |
-| **S3* · Complementary audit** | — | Task completion currently trusts worker result; no proven separate raw artifact challenge/re-audit on normal path | **P0 → optional S3*=C** |
-| **S4 · Outside-and-then** | — | Memory/SONA internal learning and maintainer Dream Cycle do not alone close prospective environment sensing | DEFER |
-| **S5 · Policy and identity** | — | Human/deployer retains ultimate permission and policy choices | NO_TARGET |
-
-## Operator question and answer
-
-Ruflo's [current coordinator](https://github.com/ruvnet/ruflo/blob/3c2ae9117091675878a1b52998c382570902ae39/v3/%40claude-flow/swarm/src/unified-coordinator.ts) marks a worker task complete from the worker's reported result. Could a **separately authorized auditor** read the actual resulting code/test artifact, challenge the completion claim, and return a binding `HOLD/REWORK/re-audit` signal to current coordination? This is a plausible and source-located **S3* construction hypothesis**, not a diagnosed user incident or a request to force a new product feature.
-
-**Track A:** existing swarm tests, logs, security/consensus, [action-receipt Issue #1309](https://github.com/ruvnet/ruflo/issues/1309) and **open** [federation verifier PR #3296](https://github.com/ruvnet/ruflo/pull/3296) help but do not prove an ordinary-task independent audit with corrective closure on main. **Track B:** opt-in separate read-only verifier, pinned raw artifacts, independent verdict, parent-authorized hold/rework, and subsequent re-audit. A cheaper deterministic test or self-review may suffice in many actual deployments and should be compared, not dismissed.
-
-**Decision: GO / NEEDS_EVIDENCE (proposal-stage only).** The maintainer decides whether to build it. Native tests and costs **NOT_RUN / NOT_MEASURED**. No source product patch, new Index C, or third-party publication.
-
-## Historical comparison and next permitted action
-
-The existing [feasibility-review-20261118](https://github.com/opensiro-contributions/ruflo/blob/cdf3e021c87f9f971661728253213f7343b91d75/.opensiro/issues/feasibility-review-20261118/roadmap.md) says **NO_GO** about a *different* native [#3191 pre-action feasibility gate](https://github.com/ruvnet/ruflo/issues/3191). Its evidence remains unchanged: this new post-task audit is **not a reversal** of that separate verdict. The immediate next step, if authorized for implementation later, is to test actual worker result vs raw artifact, separate identity and correction/feedback under matching baseline. Public original/fork Issue publication requires distinct exact approval.
+**Decision reason / next permitted step:** Maintainer decides whether ordinary completion seam belongs in #640; no adoption or implementation assumed.
+**Agent/developer handoff:** [constructor-sufficiency.md](constructor-sufficiency.md) and [roadmap.md](roadmap.md).
+**Rights and publication:** MIT, [CONTRIBUTING](https://github.com/ruvnet/ruflo/blob/d76790119134fe82d847e0ebced8fa16389cdbd7/CONTRIBUTING.md) issue-first; no additional CLA/DCO in inspected file, recheck future PR. ACTIVE/ALLOW and push rights. Fork Issues disabled; #640 open/unlocked. Exact consent required.
+**AI disclosure:** Prepared with AI assistance; tests and independent human review not presumed.

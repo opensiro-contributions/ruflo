@@ -5,7 +5,7 @@
 - **Historical accepted Index:** [included / S1=A S2=C S3=C S3*=— S4=— S5=—](https://github.com/opensiro/vsm-harness-index/blob/c2e43bf4750841277b3e58d8ba80314121734764/assessments/ru/ruflo.md)
 - **New proposal:** `S3*=— -> S3*=C` — **GO / NEEDS_EVIDENCE**, PLAN_ONLY, HYPOTHETICAL
 - **Research:** source-first six functions and tracks A/B; first-pass [seal](https://github.com/opensiro/upstream/issues/58#issuecomment-7043548273)
-- **Canonical:** [roadmap.md](roadmap.md) · [Human issue.md](issue.md) · [AI constructor-sufficiency.md](constructor-sufficiency.md)
+- **Canonical:** [roadmap.md](roadmap.md) · [issue.md](issue.md) · [constructor-sufficiency.md](constructor-sufficiency.md)
 - **Historical distinct old case:** [pre-action feasibility NO_GO](https://github.com/opensiro-contributions/ruflo/blob/cdf3e021c87f9f971661728253213f7343b91d75/.opensiro/issues/feasibility-review-20261118/roadmap.md), still valid and unchanged
 - **Owner:** verified `opensiro-contributions/ruflo` parent `ruvnet/ruflo`, `opensiro/meta` ACTIVE/ALLOW
 - **Native tests:** NOT_RUN · **Cost:** NOT_MEASURED · **Original product:** NOT_CHANGED · **Index regrade:** NONE
